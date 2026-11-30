@@ -13,7 +13,7 @@ Pokeverse é um projeto de uma comunidade/fraternidade universitária web voltad
   ligados à categoria e status da categoria, cada uma com o visual do tema (`public/feed-laterais.js`)
 - Criar posts com texto e/ou imagem, curtir/descurtir, comentar e apagar os próprios posts
 - Feed avisa quando chegam posts novos (confere a cada 20 s)
-- Contagem regressiva para o lançamento (5 de novembro)
+- Seção de lançamento (30 de novembro de 2026) com atalho para o feed
 - **Encontros presenciais** (`encontros.html`): marcar batalhas, trocas de cartas, torneios, maratonas e bate-papos,
   com data, local, cidade e vagas; confirmar presença ("Eu vou!"); filtros por tipo e cidade; aba "Que eu vou";
   os 3 próximos aparecem na página inicial. O local exato só aparece para quem tem conta.
