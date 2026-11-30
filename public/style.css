@@ -825,6 +825,178 @@ section[id] {
   color: #374151;
 }
 
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.25rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.footer-links a {
+  color: #9ca3af;
+  transition: color 0.15s;
+}
+
+.footer-links a:hover,
+.footer-links a[aria-current="page"] {
+  color: #fff;
+}
+
+/* ===== Termos e Privacidade ===== */
+.legal {
+  padding: 3rem 0 4rem;
+}
+
+.legal-inner {
+  max-width: 48rem;
+}
+
+.legal-head {
+  margin-bottom: 1.5rem;
+}
+
+.legal-tag {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: #fef2f2;
+  color: #dc2626;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.legal-title {
+  margin-top: 0.75rem;
+  font-size: 2.25rem;
+  font-weight: 900;
+  line-height: 1.15;
+}
+
+.legal-data {
+  margin-top: 0.5rem;
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.legal-aviso {
+  padding: 1rem 1.25rem;
+  border-left: 4px solid #fbbf24;
+  border-radius: 0.75rem;
+  background: #fffbeb;
+  color: #78350f;
+  font-size: 0.9375rem;
+}
+
+.legal-indice {
+  margin-top: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.legal-indice-titulo {
+  margin-bottom: 0.5rem;
+  font-weight: 800;
+}
+
+.legal-indice ol {
+  padding-left: 1.25rem;
+  columns: 2;
+  column-gap: 2rem;
+  font-size: 0.875rem;
+}
+
+.legal-indice li {
+  padding: 0.125rem 0;
+  break-inside: avoid;
+}
+
+.legal-indice a {
+  color: #2563eb;
+}
+
+.legal-indice a:hover {
+  text-decoration: underline;
+}
+
+.legal-corpo {
+  margin-top: 2rem;
+  padding: 2rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.legal-corpo section + section {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #f3f4f6;
+}
+
+.legal-corpo h2 {
+  margin-bottom: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.legal-corpo h3 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #374151;
+}
+
+.legal-corpo p,
+.legal-corpo li {
+  color: #374151;
+  line-height: 1.7;
+}
+
+.legal-corpo p + p,
+.legal-corpo p + ul,
+.legal-corpo ul + p {
+  margin-top: 0.75rem;
+}
+
+.legal-corpo ul {
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+
+.legal-corpo li + li {
+  margin-top: 0.25rem;
+}
+
+.legal-rodape {
+  margin-top: 1.5rem;
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+@media (max-width: 639px) {
+  .legal {
+    padding: 2rem 0 3rem;
+  }
+
+  .legal-title {
+    font-size: 1.75rem;
+  }
+
+  .legal-indice ol {
+    columns: 1;
+  }
+
+  .legal-corpo {
+    padding: 1.25rem;
+  }
+}
+
 /* ===== Responsivo ===== */
 @media (min-width: 640px) {
   .nav-link {
@@ -840,6 +1012,7 @@ section[id] {
   }
 
   .copyright {
+    max-width: 26rem;
     text-align: right;
   }
 }
@@ -2391,7 +2564,7 @@ a.cat-card {
 
 .post-numero,
 .post-hp,
-body[data-tema]:not([data-tema="padrao"]) .post-categoria {
+body[data-tema]:not([data-tema="padrao"]):not([data-tema="gerais"]) .post-categoria {
   display: none;
 }
 
@@ -3754,5 +3927,215 @@ body[data-tema="gerais"] .lateral-link {
 
   body[data-tema="cards"] .lateral-destaque::after {
     transition: none;
+  }
+}
+
+/* ===== App mobile ===== */
+.app-mobile {
+  padding: 5rem 0;
+  background: #f9fafb;
+  border-top: 1px solid #f3f4f6;
+}
+
+.app-grid {
+  display: grid;
+  gap: 3rem;
+  align-items: center;
+}
+
+.app-texto .section-title {
+  margin-top: 1rem;
+}
+
+.app-desc {
+  color: #6b7280;
+  margin-top: 1rem;
+  line-height: 1.625;
+  max-width: 34rem;
+}
+
+.app-aviso {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  background: #fef2f2;
+  border: 1px solid #fee2e2;
+  border-radius: 0.75rem;
+  color: #7f1d1d;
+  font-size: 0.9375rem;
+  max-width: 34rem;
+}
+
+.app-aviso svg {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.125rem;
+  color: #dc2626;
+}
+
+.app-aviso strong {
+  display: block;
+  color: #991b1b;
+}
+
+.app-passos {
+  list-style: none;
+  margin-top: 2rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.app-passos li {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.app-num {
+  flex-shrink: 0;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 9999px;
+  background: #111827;
+  color: #fff;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-passos h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.app-passos p {
+  font-size: 0.875rem;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.app-link {
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.app-link:hover {
+  text-decoration: underline;
+}
+
+.app-download {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.btn-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #dc2626;
+  color: #fff;
+  font-size: 1rem;
+  padding: 0.875rem 1.75rem;
+  box-shadow: 0 10px 15px -3px #fecaca, 0 4px 6px -4px #fecaca;
+}
+
+.btn-download:hover {
+  background: #b91c1c;
+}
+
+.btn-download svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.app-info {
+  font-size: 0.8125rem;
+  color: #9ca3af;
+  font-weight: 600;
+}
+
+.app-celular {
+  display: flex;
+  justify-content: center;
+}
+
+.celular {
+  width: 15rem;
+  background: #dc2626;
+  border-radius: 2rem;
+  padding: 1rem 0.875rem 1.5rem;
+  box-shadow: 0 25px 50px -12px rgb(220 38 38 / 0.35);
+  transform: rotate(-4deg);
+}
+
+.celular-topo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #fff;
+  font-weight: 800;
+  padding: 0 0.25rem 0.75rem;
+}
+
+.celular-luz {
+  width: 0.875rem;
+  height: 0.875rem;
+  border-radius: 9999px;
+  background: #60a5fa;
+  border: 2px solid #fff;
+}
+
+.celular-tela {
+  background: #fff;
+  border-radius: 1.25rem;
+  padding: 2rem 1.25rem;
+}
+
+.celular-login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.celular-logo {
+  width: 3.5rem;
+  height: 3.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.celular-campo {
+  width: 100%;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  font-size: 0.8125rem;
+  color: #6b7280;
+  background: #f9fafb;
+}
+
+.celular-botao {
+  width: 100%;
+  margin-top: 0.25rem;
+  padding: 0.625rem;
+  border-radius: 0.5rem;
+  background: #111827;
+  color: #fff;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+@media (min-width: 1024px) {
+  .app-grid {
+    grid-template-columns: 3fr 2fr;
   }
 }

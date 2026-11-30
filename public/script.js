@@ -45,6 +45,15 @@ function atualizarTela() {
   success.hidden = !usuario;
   if (usuario) successTitle.textContent = `Bem-vindo, @${usuario.nome_usuario}!`;
 
+  const passoConta = document.getElementById('app-passo-conta');
+  if (passoConta) {
+    if (usuario) {
+      passoConta.textContent = `Você já tem conta como @${usuario.nome_usuario}. É só baixar e entrar com ela.`;
+    } else {
+      passoConta.innerHTML = 'Ainda não tem? <a href="#entrar" class="app-link">Cadastre-se aqui</a>, leva menos de um minuto.';
+    }
+  }
+
   // Botões de chamada: deslogado vai para o cadastro, logado vai para o feed
   document.querySelectorAll('[data-cta]').forEach((link) => {
     link.href = usuario ? 'feed.html' : '#entrar';

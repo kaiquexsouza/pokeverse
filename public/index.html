@@ -30,6 +30,7 @@
       <nav class="nav">
         <a href="#categorias" class="nav-link">Categorias</a>
         <a href="encontros.html" class="nav-link nav-link-feed">Encontros</a>
+        <a href="#app" class="nav-link">App</a>
         <div id="nav-auth" class="nav-auth"></div>
       </nav>
     </div>
@@ -249,7 +250,7 @@
 
             <button type="submit" class="btn-submit" id="join-submit">Juntar-se à Comunidade</button>
             <p class="form-terms">Já tem conta? <button type="button" class="link" id="join-login">Faça login</button></p>
-            <p class="form-terms">Ao se cadastrar, você aceita nossos termos de participação.</p>
+            <p class="form-terms">Ao se cadastrar, você aceita os <a href="termos.html" class="link">Termos de Uso</a> e a <a href="privacidade.html" class="link">Política de Privacidade</a>.</p>
           </form>
 
           <!-- Tela de sucesso -->
@@ -325,6 +326,90 @@
     </div>
   </section>
 
+  <section id="app" class="app-mobile">
+    <div class="container app-grid">
+      <div class="app-texto">
+        <div class="pill pill-red">
+          <span>App para Android</span>
+        </div>
+        <h2 class="section-title font-outfit">Pokemax: a Pokédex <span class="text-red">no seu bolso.</span></h2>
+        <p class="app-desc">
+          Os 1.025 Pokémon de Kanto a Paldea, com busca por nome ou número, filtro por geração e ficha completa
+          com status, golpes, cadeia evolutiva e versão shiny. Tudo em português.
+        </p>
+
+        <div class="app-aviso">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="4" y="11" width="16" height="10" rx="2" />
+            <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+          </svg>
+          <p>
+            <strong>O app usa a mesma conta do Pokeverse.</strong>
+            Para entrar na Pokédex você precisa do e-mail e da senha que cadastrou aqui no site.
+          </p>
+        </div>
+
+        <ol class="app-passos">
+          <li>
+            <span class="app-num font-outfit">1</span>
+            <div>
+              <h3 class="font-outfit">Crie sua conta no site</h3>
+              <p id="app-passo-conta">Ainda não tem? <a href="#entrar" class="app-link">Cadastre-se aqui</a>, leva menos de um minuto.</p>
+            </div>
+          </li>
+          <li>
+            <span class="app-num font-outfit">2</span>
+            <div>
+              <h3 class="font-outfit">Baixe e instale o APK</h3>
+              <p>Abra o arquivo no celular. Se o Android pedir, permita "instalar apps desconhecidos" para o navegador.</p>
+            </div>
+          </li>
+          <li>
+            <span class="app-num font-outfit">3</span>
+            <div>
+              <h3 class="font-outfit">Entre com o mesmo login</h3>
+              <p>Use o e-mail e a senha do Pokeverse e pronto, a Pokédex está liberada.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="app-download">
+          <a href="downloads/pokemax.apk" download="Pokemax.apk" class="btn btn-download">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 3v12M7 10l5 5 5-5M5 21h14" />
+            </svg>
+            Baixar APK
+          </a>
+          <span class="app-info">Somente Android · 13,4 MB</span>
+        </div>
+      </div>
+
+      <div class="app-celular" aria-hidden="true">
+        <div class="celular">
+          <div class="celular-topo">
+            <span class="celular-luz"></span>
+            <span class="font-outfit">Pokemax</span>
+          </div>
+          <div class="celular-tela">
+            <div class="celular-login">
+              <svg viewBox="0 0 32 32" class="celular-logo">
+                <path d="M 2 16 A 14 14 0 0 1 30 16 Z" fill="#DC2626" />
+                <path d="M 2 16 A 14 14 0 0 0 30 16 Z" fill="#fff" />
+                <circle cx="16" cy="16" r="14" fill="none" stroke="#111827" stroke-width="2.5" />
+                <line x1="2" y1="16" x2="30" y2="16" stroke="#111827" stroke-width="2.5" />
+                <circle cx="16" cy="16" r="5" fill="#111827" />
+                <circle cx="16" cy="16" r="3" fill="#fff" />
+              </svg>
+              <span class="celular-campo">ash@pallet.town</span>
+              <span class="celular-campo">••••••••</span>
+              <span class="celular-botao">Entrar com Pokeverse</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="encontros" class="meetups" hidden>
     <div class="container">
       <div class="meetups-head">
@@ -367,9 +452,14 @@
         <span class="footer-name font-outfit">Pokeverse</span>
       </div>
 
+      <nav class="footer-links" aria-label="Documentos">
+        <a href="termos.html">Termos de Uso</a>
+        <a href="privacidade.html">Privacidade</a>
+      </nav>
+
       <p class="copyright">
-        © <span id="year"></span> Pokeverse. Todos os direitos reservados.<br />
-        <span class="copyright-muted">Não afiliado à Nintendo ou The Pokémon Company.</span>
+        © <span id="year"></span> Pokeverse · Projeto acadêmico sem fins lucrativos.<br />
+        <span class="copyright-muted">Pokémon e marcas relacionadas pertencem à Nintendo, The Pokémon Company, Game Freak e Creatures Inc. Não afiliado nem endossado por elas.</span>
       </p>
     </div>
   </footer>

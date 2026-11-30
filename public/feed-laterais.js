@@ -5,7 +5,6 @@ const Laterais = (() => {
   const direita = document.getElementById('lateral-direita');
 
   const TITULOS = {
-    '': { destaques: 'Destaques', treinadores: 'Treinadores mais ativos', encontros: 'Próximos encontros', status: 'Status do feed' },
     jogos: { destaques: 'Destaques', treinadores: 'Treinadores da rota', encontros: 'Próximas batalhas', status: 'Ficha da categoria' },
     animes: { destaques: 'Cenas marcantes', treinadores: 'Elenco principal', encontros: 'Próximas maratonas', status: 'Audiência' },
     cards: { destaques: 'Cartas raras', treinadores: 'Colecionadores', encontros: 'Trocas e torneios', status: 'Coleção' },
@@ -21,7 +20,6 @@ const Laterais = (() => {
   };
 
   const ENFEITES = {
-    '': () => el('div', { class: 'enfeite-pokebola' }),
     jogos: () => el('div', { class: 'enfeite-start' }, [el('span', { text: 'PRESS START' })]),
     animes: () => el('div', { class: 'enfeite-onomatopeia' }, [el('span', { text: 'GO!' })]),
     cards: () => el('div', { class: 'enfeite-deck' }, [el('span'), el('span'), el('span')]),
@@ -35,6 +33,7 @@ const Laterais = (() => {
   const LIMITE_POSTS = 100;
 
   let categoria = '';
+  const visual = () => categoria || 'gerais';
   let posts = [];
   let encontros = null;
   let pedidoEncontros = 0;
@@ -87,7 +86,7 @@ const Laterais = (() => {
         )
       : vazio('Nenhum post curtido ainda.');
 
-    return bloco('bloco-destaques', TITULOS[categoria].destaques, conteudo);
+    return bloco('bloco-destaques', TITULOS[visual()].destaques, conteudo);
   }
 
   function blocoTreinadores() {
@@ -110,7 +109,7 @@ const Laterais = (() => {
         )
       : vazio('Ninguém postou aqui ainda.');
 
-    return bloco('bloco-treinadores', TITULOS[categoria].treinadores, conteudo);
+    return bloco('bloco-treinadores', TITULOS[visual()].treinadores, conteudo);
   }
 
   function blocoStatus() {
@@ -129,7 +128,7 @@ const Laterais = (() => {
         el('span', { class: 'lateral-stat-rotulo', text: rotulo }),
       ]);
 
-    return bloco('bloco-status', TITULOS[categoria].status, [
+    return bloco('bloco-status', TITULOS[visual()].status, [
       el('div', { class: 'lateral-stats' }, [
         item(totais.posts, 'Posts'),
         item(totais.curtidas, 'Curtidas'),
@@ -168,7 +167,7 @@ const Laterais = (() => {
       );
     }
 
-    return bloco('bloco-encontros', TITULOS[categoria].encontros, [
+    return bloco('bloco-encontros', TITULOS[visual()].encontros, [
       conteudo,
       el('a', { href: 'encontros.html', class: 'lateral-link', text: 'Ver todos os encontros →' }),
     ]);
@@ -176,7 +175,7 @@ const Laterais = (() => {
 
   function renderizar() {
     agendado = false;
-    esquerda.replaceChildren(blocoStatus(), el('div', { class: 'lateral-enfeite', 'aria-hidden': 'true' }, ENFEITES[categoria]()));
+    esquerda.replaceChildren(blocoStatus(), el('div', { class: 'lateral-enfeite', 'aria-hidden': 'true' }, ENFEITES[visual()]()));
     direita.replaceChildren(blocoDestaques(), blocoEncontros(), blocoTreinadores());
   }
 
