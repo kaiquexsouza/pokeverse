@@ -74,7 +74,6 @@ function fecharImagem() {
 }
 
 const TEMAS = {
-  '': { selo: 'Comunidade', titulo: 'O que os treinadores estão ', destaque: 'dizendo.' },
   jogos: { selo: 'Jogos Pokémon', titulo: 'Um treinador selvagem ', destaque: 'quer conversar!' },
   animes: { selo: 'EP. 02 · Animes', titulo: 'A jornada ', destaque: 'continua!' },
   cards: { selo: 'Trading Cards', titulo: 'Mostre suas ', destaque: 'melhores cartas!' },
@@ -108,7 +107,7 @@ const avisoNovos = el('button', { type: 'button', class: 'feed-novos', hidden: t
 listaPosts.before(avisoNovos);
 
 let categoriaAtual = new URLSearchParams(location.search).get('categoria');
-if (!CATEGORIAS[categoriaAtual]) categoriaAtual = '';
+if (!CATEGORIAS[categoriaAtual] || categoriaAtual === 'gerais') categoriaAtual = '';
 
 function mostrarStatus(texto) {
   statusFeed.textContent = texto || '';
@@ -131,11 +130,12 @@ tabs.addEventListener('click', (evento) => {
 });
 
 function aplicarTema() {
-  const tema = TEMAS[categoriaAtual];
-  document.body.dataset.tema = categoriaAtual || 'padrao';
+  const visual = categoriaAtual || 'gerais';
+  const tema = TEMAS[visual];
+  document.body.dataset.tema = visual;
   feedPill.replaceChildren(el('span', { class: 'pulse-dot' }), el('span', { text: tema.selo }));
   feedTitulo.replaceChildren(tema.titulo, el('span', { class: 'text-red', text: tema.destaque }));
-  temaArte.replaceChildren(...(ARTES[categoriaAtual] ? ARTES[categoriaAtual]() : []));
+  temaArte.replaceChildren(...ARTES[visual]());
   Laterais.trocarCategoria(categoriaAtual);
 }
 

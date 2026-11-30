@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade · PokeVerse</title>
+  <meta name="description" content="Política de Privacidade do Pokeverse, projeto acadêmico de comunidade de fãs de Pokémon." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <svg viewBox="0 0 32 32" class="brand-logo" xmlns="http://www.w3.org/2000/svg">
+          <path d="M 2 16 A 14 14 0 0 1 30 16 Z" fill="white" />
+          <path d="M 2 16 A 14 14 0 0 0 30 16 Z" fill="#FBBF24" />
+          <circle cx="16" cy="16" r="14" fill="none" stroke="white" stroke-width="2.5" />
+          <line x1="2" y1="16" x2="30" y2="16" stroke="white" stroke-width="2.5" />
+          <circle cx="16" cy="16" r="5" fill="white" />
+          <circle cx="16" cy="16" r="3" fill="#DC2626" />
+        </svg>
+        <span class="brand-name font-outfit">Pokeverse</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html#categorias" class="nav-link">Categorias</a>
+        <a href="feed.html" class="nav-link nav-link-feed">Feed</a>
+        <a href="encontros.html" class="nav-link nav-link-feed">Encontros</a>
+        <a href="index.html#app" class="nav-link">App</a>
+        <div id="nav-auth" class="nav-auth"></div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="legal">
+    <div class="container legal-inner">
+      <div class="legal-head">
+        <span class="legal-tag">Documento legal</span>
+        <h1 class="legal-title font-outfit">Política de Privacidade</h1>
+        <p class="legal-data">Última atualização: 25 de novembro de 2026</p>
+      </div>
+
+      <div class="legal-aviso">
+        <strong>Resumo rápido:</strong> coletamos só o necessário para a comunidade funcionar (nome de usuário, e-mail,
+        senha protegida e o que você publica). Não vendemos dados, não temos anúncios e não usamos rastreadores.
+        O Pokeverse é um projeto acadêmico sem fins lucrativos e não tem vínculo com a Nintendo ou a The Pokémon Company.
+      </div>
+
+      <nav class="legal-indice" aria-label="Índice">
+        <p class="legal-indice-titulo font-outfit">Nesta página</p>
+        <ol>
+          <li><a href="#quem-somos">Quem cuida dos seus dados</a></li>
+          <li><a href="#dados">Dados que coletamos</a></li>
+          <li><a href="#uso">Para que usamos</a></li>
+          <li><a href="#publico">O que fica visível para outros</a></li>
+          <li><a href="#navegador">Dados no seu navegador</a></li>
+          <li><a href="#terceiros">Compartilhamento e terceiros</a></li>
+          <li><a href="#seguranca">Segurança</a></li>
+          <li><a href="#retencao">Por quanto tempo guardamos</a></li>
+          <li><a href="#direitos">Seus direitos (LGPD)</a></li>
+          <li><a href="#menores">Crianças e adolescentes</a></li>
+          <li><a href="#mudancas">Mudanças nesta política</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ol>
+      </nav>
+
+      <article class="legal-corpo">
+        <section id="quem-somos">
+          <h2 class="font-outfit">1. Quem cuida dos seus dados</h2>
+          <p>
+            O Pokeverse é um trabalho universitário da disciplina de Desenvolvimento Mobile e Web. Os estudantes autores do
+            projeto são os responsáveis pelo tratamento dos dados descritos aqui, de acordo com a Lei Geral de Proteção de
+            Dados (Lei nº 13.709/2018, LGPD). A Nintendo, a The Pokémon Company e outras empresas da franquia
+            <strong>não recebem nem tratam</strong> nenhum dado deste site.
+          </p>
+        </section>
+
+        <section id="dados">
+          <h2 class="font-outfit">2. Dados que coletamos</h2>
+          <h3 class="font-outfit">Que você informa</h3>
+          <ul>
+            <li><strong>Cadastro:</strong> nome de usuário, e-mail e senha. A senha nunca é guardada como texto, só em forma criptografada (hash bcrypt).</li>
+            <li><strong>Conteúdo:</strong> posts (texto, categoria e imagem opcional), comentários e curtidas.</li>
+            <li><strong>Encontros:</strong> título, tipo, descrição, data, local, cidade e número de vagas dos encontros que você cria, e a lista de encontros em que você se inscreve.</li>
+          </ul>
+          <h3 class="font-outfit">Que são gerados automaticamente</h3>
+          <ul>
+            <li>data e hora de criação da conta e de cada publicação;</li>
+            <li>endereço IP, usado temporariamente para limitar tentativas repetidas de login e cadastro (proteção contra abuso).</li>
+          </ul>
+          <p>Não coletamos CPF, telefone, endereço residencial, localização do aparelho, contatos ou dados de pagamento.</p>
+        </section>
+
+        <section id="uso">
+          <h2 class="font-outfit">3. Para que usamos</h2>
+          <ul>
+            <li>criar e manter sua conta e permitir o login (com base na execução do serviço que você pediu ao se cadastrar);</li>
+            <li>mostrar seus posts, comentários, curtidas e encontros na comunidade;</li>
+            <li>proteger a plataforma contra spam, ataques e uso indevido (legítimo interesse);</li>
+            <li>demonstrar o funcionamento do sistema na avaliação acadêmica do projeto.</li>
+          </ul>
+          <p>Não usamos seus dados para publicidade, perfil de consumo ou qualquer fim comercial.</p>
+        </section>
+
+        <section id="publico">
+          <h2 class="font-outfit">4. O que fica visível para outros</h2>
+          <p>
+            Qualquer visitante pode ver seu <strong>nome de usuário</strong> e o que você publica: posts, imagens,
+            comentários e encontros criados. Usuários logados também veem quem se inscreveu em cada encontro. Seu <strong>e-mail e sua senha nunca são
+            exibidos</strong> para outros usuários. Pense bem antes de publicar informações pessoais, como o endereço exato
+            da sua casa.
+          </p>
+        </section>
+
+        <section id="navegador">
+          <h2 class="font-outfit">5. Dados no seu navegador</h2>
+          <p>
+            Para manter você conectado, o site guarda no <em>localStorage</em> do navegador um token de sessão (válido por
+            7 dias) e seu nome de usuário. Clicar em <strong>Sair</strong> apaga essas informações.
+            O Pokeverse <strong>não usa cookies de rastreamento, ferramentas de analytics nem pixels de anúncios</strong>.
+          </p>
+        </section>
+
+        <section id="terceiros">
+          <h2 class="font-outfit">6. Compartilhamento e terceiros</h2>
+          <p>Não vendemos, alugamos nem cedemos seus dados. Alguns serviços de terceiros são usados no funcionamento do site:</p>
+          <ul>
+            <li><strong>Google Fonts:</strong> as fontes das páginas são carregadas dos servidores do Google, que recebem seu endereço IP ao baixá-las;</li>
+            <li><strong>Google Maps:</strong> só quando você clica no endereço de um encontro, abrindo o mapa no site do Google;</li>
+            <li><strong>Hospedagem e banco de dados:</strong> o servidor e o banco PostgreSQL ficam em um provedor de hospedagem, que armazena os dados em nosso nome.</li>
+          </ul>
+          <p>Dados também podem ser fornecidos a autoridades quando a lei exigir.</p>
+        </section>
+
+        <section id="seguranca">
+          <h2 class="font-outfit">7. Segurança</h2>
+          <p>
+            Adotamos medidas como criptografia das senhas, tokens de acesso com prazo de validade, cabeçalhos de segurança
+            HTTP e limite de tentativas de login. Mesmo assim, por ser um projeto de estudo, não podemos garantir segurança
+            total. Use uma senha que você <strong>não usa em nenhum outro site</strong>.
+          </p>
+        </section>
+
+        <section id="retencao">
+          <h2 class="font-outfit">8. Por quanto tempo guardamos</h2>
+          <p>
+            Os dados ficam guardados enquanto sua conta existir ou enquanto o projeto estiver no ar. Quando uma conta é
+            excluída, todos os posts, imagens, comentários, curtidas, encontros e inscrições ligados a ela são apagados juntos.
+            Ao fim do projeto acadêmico, o banco de dados pode ser apagado por completo.
+          </p>
+        </section>
+
+        <section id="direitos">
+          <h2 class="font-outfit">9. Seus direitos (LGPD)</h2>
+          <p>Você pode, a qualquer momento:</p>
+          <ul>
+            <li>confirmar se tratamos seus dados e pedir uma cópia deles;</li>
+            <li>corrigir dados incompletos ou errados;</li>
+            <li>pedir a exclusão da sua conta e de todos os seus dados;</li>
+            <li>revogar seu consentimento e tirar dúvidas sobre o uso das suas informações.</li>
+          </ul>
+          <p>
+            Você mesmo pode apagar seus posts e encontros pela plataforma. Para os outros pedidos, incluindo a exclusão da
+            conta, escreva para o <a href="#contato" class="link">contato</a> usando o e-mail cadastrado. Também é possível
+            reclamar à Autoridade Nacional de Proteção de Dados (ANPD).
+          </p>
+        </section>
+
+        <section id="menores">
+          <h2 class="font-outfit">10. Crianças e adolescentes</h2>
+          <p>
+            O Pokeverse não é destinado a menores de 13 anos. Adolescentes entre 13 e 18 anos devem usar a plataforma com a
+            autorização dos responsáveis. Se você é responsável e descobriu que uma criança criou uma conta, fale com a gente
+            para que ela seja removida.
+          </p>
+        </section>
+
+        <section id="mudancas">
+          <h2 class="font-outfit">11. Mudanças nesta política</h2>
+          <p>
+            Esta política pode ser atualizada. A data no topo da página mostra a versão em vigor. Mudanças importantes serão
+            informadas na página inicial.
+          </p>
+        </section>
+
+        <section id="contato">
+          <h2 class="font-outfit">12. Contato</h2>
+          <p>
+            Pedidos sobre seus dados ou dúvidas sobre privacidade:
+            <a href="mailto:contato@pokeverse.com.br" class="link">contato@pokeverse.com.br</a>.
+          </p>
+        </section>
+      </article>
+
+      <p class="legal-rodape">
+        Veja também os <a href="termos.html" class="link">Termos de Uso</a>.
+      </p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <svg viewBox="0 0 32 32" class="footer-logo" xmlns="http://www.w3.org/2000/svg">
+          <path d="M 2 16 A 14 14 0 0 1 30 16 Z" fill="#DC2626" />
+          <path d="M 2 16 A 14 14 0 0 0 30 16 Z" fill="#FBBF24" />
+          <circle cx="16" cy="16" r="14" fill="none" stroke="#6B7280" stroke-width="2" />
+          <line x1="2" y1="16" x2="30" y2="16" stroke="#6B7280" stroke-width="2" />
+          <circle cx="16" cy="16" r="5" fill="#6B7280" />
+          <circle cx="16" cy="16" r="3" fill="#374151" />
+        </svg>
+        <span class="footer-name font-outfit">Pokeverse</span>
+      </div>
+
+      <nav class="footer-links" aria-label="Documentos">
+        <a href="termos.html">Termos de Uso</a>
+        <a href="privacidade.html" aria-current="page">Privacidade</a>
+      </nav>
+
+      <p class="copyright">
+        © <span id="year"></span> Pokeverse · Projeto acadêmico sem fins lucrativos.<br />
+        <span class="copyright-muted">Pokémon e marcas relacionadas pertencem à Nintendo, The Pokémon Company, Game Freak e Creatures Inc. Não afiliado nem endossado por elas.</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
