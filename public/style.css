@@ -1138,68 +1138,33 @@ section[id] {
   font-size: 0.875rem;
 }
 
-.countdown {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1rem;
+.launch-cta {
+  display: flex;
+  justify-content: center;
 }
 
-.countdown-box {
-  position: relative;
-  padding: 1.75rem 0.5rem 1.25rem;
+.btn-feed {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.125rem 2.25rem;
   border-radius: 1rem;
-  background: #fff;
+  background: #fbbf24;
   color: #111827;
-  text-align: center;
+  font-size: 1.125rem;
+  font-weight: 800;
   box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.3), 0 4px 6px -4px rgb(0 0 0 / 0.3);
+  transition: background 0.15s, transform 0.15s;
 }
 
-.countdown-box::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 0.625rem;
-  border-radius: 1rem 1rem 0 0;
-  background: #dc2626;
+.btn-feed:hover {
+  background: #f59e0b;
+  transform: translateY(-2px);
 }
 
-.countdown-box::after {
-  content: '';
-  position: absolute;
-  top: -0.125rem;
-  left: 50%;
-  width: 0.875rem;
-  height: 0.875rem;
-  border: 3px solid #111827;
-  border-radius: 9999px;
-  background: #fff;
-  transform: translateX(-50%);
-}
-
-.countdown-value {
-  display: block;
-  font-size: 3rem;
-  font-weight: 900;
-  line-height: 1;
-  font-variant-numeric: tabular-nums;
-}
-
-.countdown-label {
-  display: block;
-  margin-top: 0.5rem;
-  color: #6b7280;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-@media (min-width: 640px) {
-  .countdown {
-    grid-template-columns: repeat(4, 1fr);
-  }
+.btn-feed svg {
+  width: 1.25rem;
+  height: 1.25rem;
 }
 
 @media (min-width: 1024px) {
@@ -1925,68 +1890,33 @@ a.cat-card {
   font-size: 0.875rem;
 }
 
-.countdown {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1rem;
+.launch-cta {
+  display: flex;
+  justify-content: center;
 }
 
-.countdown-box {
-  position: relative;
-  padding: 1.75rem 0.5rem 1.25rem;
+.btn-feed {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.125rem 2.25rem;
   border-radius: 1rem;
-  background: #fff;
+  background: #fbbf24;
   color: #111827;
-  text-align: center;
+  font-size: 1.125rem;
+  font-weight: 800;
   box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.3), 0 4px 6px -4px rgb(0 0 0 / 0.3);
+  transition: background 0.15s, transform 0.15s;
 }
 
-.countdown-box::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 0.625rem;
-  border-radius: 1rem 1rem 0 0;
-  background: #dc2626;
+.btn-feed:hover {
+  background: #f59e0b;
+  transform: translateY(-2px);
 }
 
-.countdown-box::after {
-  content: '';
-  position: absolute;
-  top: -0.125rem;
-  left: 50%;
-  width: 0.875rem;
-  height: 0.875rem;
-  border: 3px solid #111827;
-  border-radius: 9999px;
-  background: #fff;
-  transform: translateX(-50%);
-}
-
-.countdown-value {
-  display: block;
-  font-size: 3rem;
-  font-weight: 900;
-  line-height: 1;
-  font-variant-numeric: tabular-nums;
-}
-
-.countdown-label {
-  display: block;
-  margin-top: 0.5rem;
-  color: #6b7280;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-@media (min-width: 640px) {
-  .countdown {
-    grid-template-columns: repeat(4, 1fr);
-  }
+.btn-feed svg {
+  width: 1.25rem;
+  height: 1.25rem;
 }
 
 @media (min-width: 1024px) {
@@ -3123,6 +3053,14 @@ body[data-tema="gerais"] .post-autor {
 
 body[data-tema="gerais"] .post-tempo {
   color: #fecaca;
+}
+
+body[data-tema="gerais"] .comentario .post-autor {
+  color: #1f2937;
+}
+
+body[data-tema="gerais"] .comentario .post-tempo {
+  color: #9ca3af;
 }
 
 body[data-tema="gerais"] .post-apagar {

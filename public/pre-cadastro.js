@@ -58,12 +58,6 @@ async function carregarLancamento() {
     }
 
     const data = new Date(launchAt);
-    const campos = {
-      dias: document.getElementById('cd-dias'),
-      horas: document.getElementById('cd-horas'),
-      minutos: document.getElementById('cd-minutos'),
-      segundos: document.getElementById('cd-segundos'),
-    };
     const dataFormatada = new Intl.DateTimeFormat('pt-BR', {
       weekday: 'long',
       day: 'numeric',
@@ -78,30 +72,15 @@ async function carregarLancamento() {
         minute: '2-digit',
       })}h (horário de Brasília)`;
 
-    function doisDigitos(numero) {
-      return String(numero).padStart(2, '0');
+    const restante = data.getTime() - Date.now();
+    if (launched) {
+      ativarModoLancado();
+    } else if (restante <= 0) {
+      window.location.reload();
+    } else {
+      // Recarrega a página quando o lançamento chegar (limite do setTimeout: ~24 dias)
+      setTimeout(() => window.location.reload(), Math.min(restante, 2 ** 31 - 1));
     }
-
-    let intervalo;
-    const atualizar = () => {
-      const restante = data.getTime() - Date.now();
-      const totalSegundos = Math.max(0, Math.floor(restante / 1000));
-      campos.dias.textContent = doisDigitos(Math.floor(totalSegundos / 86400));
-      campos.horas.textContent = doisDigitos(Math.floor((totalSegundos % 86400) / 3600));
-      campos.minutos.textContent = doisDigitos(Math.floor((totalSegundos % 3600) / 60));
-      campos.segundos.textContent = doisDigitos(totalSegundos % 60);
-
-      if (restante <= 0 || launched) {
-        clearInterval(intervalo);
-        if (restante <= 0 && !launched) {
-          window.location.reload();
-          return;
-        }
-        ativarModoLancado();
-      }
-    };
-    atualizar();
-    intervalo = setInterval(atualizar, 1000);
   } catch {
     document.getElementById('launch-date').textContent = 'Data de lançamento em breve';
   }
@@ -109,6 +88,7 @@ async function carregarLancamento() {
   function ativarModoLancado() {
     registrationForm.dataset.lancado = 'true';
     document.querySelector('.pill-red span:last-child').textContent = 'Comunidade lançada';
+    document.querySelector('.pill-yellow span:last-child').textContent = 'Já disponível';
     document.querySelector('.hero-desc').textContent =
       'O Pokeverse já está no ar. Crie sua conta e comece a conversar com outros treinadores.';
     document.querySelector('.pill-blue span').textContent = 'Cadastro gratuito';
